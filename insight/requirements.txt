@@ -1,5 +1,5 @@
 # Runtime. boto3 is supplied by the Lambda runtime.
-fastapi>=0.115,<1
+fastapi>=0.168.4,<1
 langgraph>=1.0,<2
 numpy>=1.26,<3
 # Pinned: newer Linux wheels are larger and leave little room under Lambda's size limit.
