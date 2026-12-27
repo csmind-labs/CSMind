@@ -277,7 +277,7 @@ Resources:
             Condition:
               StringEquals:
                 token.actions.githubusercontent.com:aud: sts.amazonaws.com
-                token.actions.githubusercontent.com:sub: 'repo:mohithgowdaktech@363428827/CSMind@1476323700:ref:refs/heads/main'
+                token.actions.githubusercontent.com:sub: 'repo:csmind-labs@374389415/CSMind@1476323700:ref:refs/heads/main'
       Policies:
         - PolicyName: UpdateTrialCode
           PolicyDocument:
